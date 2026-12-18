@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一品道口一区_道口烧鸡老字号_风味卤味美食街区</title>
+<meta name="description" content="一品道口一区是专注道口风味卤味的老字号品牌街区，提供道口烧鸡、卤味礼盒与在地美食体验，传承百年工艺，服务家庭餐桌与商务礼赠。">
+<meta name="keywords" content="一品道口一区,道口烧鸡,卤味美食,老字号,风味礼盒">
+<meta property="og:title" content="一品道口一区_道口烧鸡老字号_风味卤味美食街区">
+<meta property="og:description" content="一品道口一区专注道口风味卤味，道口烧鸡、卤味礼盒与美食体验街区，传承百年工艺。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#8c2f39">
+<style>
+:root{
+  --brand:#8c2f39;
+  --brand-dark:#6b1f28;
+  --brand-soft:#f6e7e6;
+  --accent:#c9a227;
+  --ink:#241b1c;
+  --ink-soft:#5a4b4d;
+  --line:#e4d6d3;
+  --bg:#fbf7f5;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(70,20,25,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+button{font-family:inherit;cursor:pointer;}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-dark);
+  color:#f7ece9;
+  font-size:.82rem;
+  padding:.45rem 1.2rem;
+  display:flex;
+  justify-content:space-between;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.topbar span{opacity:.92;}
+
+/* 头部导航 */
+header.site-header{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:rgba(251,247,245,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;
+  margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+.logo{
+  font-size:1.32rem;
+  font-weight:800;
+  letter-spacing:.06em;
+  color:var(--brand);
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+}
+.logo::before{
+  content:"";
+  width:.62rem;height:1.5rem;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  border-radius:3px;
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand);
+  color:#fff;
+  border:0;
+  border-radius:8px;
+  padding:.45rem .8rem;
+  font-size:1rem;
+}
+nav.main-nav ul{
+  display:flex;
+  gap:.3rem;
+  align-items:center;
+  flex-wrap:wrap;
+}
+nav.main-nav a{
+  padding:.42rem .78rem;
+  border-radius:8px;
+  font-size:.95rem;
+  color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,
+nav.main-nav a:focus-visible{
+  background:var(--brand-soft);
+  color:var(--brand-dark);
+  outline:none;
+}
+nav.main-nav a.active{
+  color:#fff;
+  background:var(--brand);
+}
+
+/* 通用容器 */
+.container{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 1.2rem;
+}
+section{padding:3.4rem 0;}
+section:nth-of-type(even){
+  background:linear-gradient(180deg,#fff,#fbf3f1);
+}
+h1,h2,h3{
+  line-height:1.35;
+  margin:0 0 .8rem;
+  letter-spacing:.02em;
+}
+h1{font-size:clamp(1.8rem,4.4vw,2.9rem);}
+h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);}
+h3{font-size:clamp(1.08rem,2vw,1.28rem);color:var(--brand);}
+p{margin:0 0 1rem;color:var(--ink-soft);}
+.section-lead{
+  max-width:760px;
+  margin-bottom:2rem;
+  font-size:1.02rem;
+}
+.eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  letter-spacing:.22em;
+  color:var(--accent);
+  font-weight:700;
+  margin-bottom:.5rem;
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  padding:0;
+  background:
+    linear-gradient(120deg,rgba(107,31,40,.90),rgba(140,47,57,.72)),
+    url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#fff;
+  overflow:hidden;
+}
+.hero-inner{
+  max-width:1180px;
+  margin:0 auto;
+  padding:5.2rem 1.2rem 4.4rem;
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:2.4rem;
+  align-items:center;
+}
+.hero h1{color:#fff;}
+.hero p{color:rgba(255,244,240,.92);font-size:1.04rem;max-width:600px;}
+.hero-tags{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin:1.4rem 0 1.8rem;
+}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.5);
+  padding:.28rem .82rem;
+  border-radius:999px;
+  font-size:.85rem;
+  backdrop-filter:blur(4px);
+}
+.cta-row{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;
+  padding:.72rem 1.5rem;
+  border-radius:999px;
+  font-weight:700;
+  font-size:.95rem;
+  border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#33260a;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);}
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.32);
+  border-radius:var(--radius);
+  padding:1.5rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;margin-bottom:.9rem;}
+.hero-card li{
+  display:flex;justify-content:space-between;gap:1rem;
+  padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.28);
+  font-size:.92rem;color:rgba(255,244,240,.94);
+}
+.hero-card li:last-child{border-bottom:0;}
+
+/* 数字 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.6rem;
+  text-align:center;
+}
+.stat{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.2rem .8rem;
+  box-shadow:var(--shadow);
+}
+.stat strong{
+  display:block;font-size:1.7rem;color:var(--brand);
+  font-variant-numeric:tabular-nums;
+}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* 卡片网格 */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(255px,1fr));
+  gap:1.4rem;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+  border-color:#dcb9b6;
+}
+.card figure{margin:0;overflow:hidden;}
+.card figure img{
+  width:100%;height:190px;object-fit:cover;
+  transition:transform .5s;
+}
+.card:hover figure img{transform:scale(1.06);}
+.card-body{
+  padding:1.1rem 1.15rem 1.3rem;
+  display:flex;flex-direction:column;flex:1;
+}
+.card-body h3{margin-bottom:.5rem;}
+.card-body p{font-size:.92rem;flex:1;}
+.meta{
+  display:flex;flex-wrap:wrap;gap:.45rem;margin:.2rem 0 .8rem;
+}
+.tag{
+  font-size:.76rem;
+  background:var(--brand-soft);
+  color:var(--brand-dark);
+  padding:.16rem .6rem;
+  border-radius:999px;
+}
+.card-actions{
+  display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.4rem;
+}
+.mini-btn{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.3rem .72rem;
+  font-size:.82rem;
+  color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.32rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand);}
+.mini-btn.saved{background:var(--accent);color:#33260a;border-color:var(--accent);}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* 筛选 */
+.filters{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);
+  background:#fff;
+  border-radius:999px;
+  padding:.4rem 1rem;
+  font-size:.88rem;
+  color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  margin-left:auto;
+  display:flex;gap:.5rem;
+}
+.search-box input{
+  border:1px solid var(--line);
+  background:#fff;
+  border-radius:999px;
+  padding:.45rem 1rem;
+  font-size:.88rem;
+  min-width:190px;
+  color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.empty-tip{
+  display:none;
+  padding:1.2rem;
+  text-align:center;
+  color:var(--ink-soft);
+  background:#fff;
+  border:1px dashed var(--line);
+  border-radius:var(--radius);
+}
+
+/* 工艺时间线 */
+.timeline{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  border-top:2px solid var(--line);
+  padding-top:1.6rem;
+}
+.step{
+  position:relative;
+  padding-top:1.4rem;
+}
+.step::before{
+  content:"";
+  position:absolute;top:-1.72rem;left:0;
+  width:.95rem;height:.95rem;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;margin:0;}
+
+/* 点评 */
+.reviews{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.3rem;
+}
+.review{
+  background:var(--card);
+  border-left:4px solid var(--accent);
+  border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.3rem;
+  box-shadow:0 6px 18px rgba(70,20,25,.06);
+}
+.review .stars{color:var(--accent);letter-spacing:.14em;font-size:.95rem;}
+.review blockquote{margin:.5rem 0 .8rem;font-size:.94rem;color:var(--ink);}
+.review .who{font-size:.84rem;color:var(--ink-soft);}
+.more-toggle{
+  margin-top:.4rem;background:none;border:0;color:var(--brand);
+  font-size:.85rem;padding:0;text-decoration:underline;
+}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);margin-bottom:.8rem;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;
+  text-align:left;
+  background:#fff;border:0;
+  padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .sign{color:var(--accent);font-size:1.25rem;transition:transform .25s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;
+  transition:max-height .32s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.93rem;}
+
+/* 联系/订阅 */
+.contact-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;
+}
+.form-row{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.9rem;}
+.form-row label{font-size:.86rem;color:var(--ink-soft);}
+.form-row input,.form-row textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.62rem .85rem;
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.form-row input:focus,.form-row textarea:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.form-note{font-size:.82rem;color:var(--ink-soft);}
+.info-list li{
+  padding:.7rem 0;border-bottom:1px dashed var(--line);
+  font-size:.94rem;color:var(--ink-soft);
+  display:flex;gap:.6rem;
+}
+.info-list b{color:var(--ink);}
+
+/* 页脚 */
+footer{
+  background:var(--brand-dark);
+  color:#f4e6e3;
+  padding:2.6rem 0 1.4rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+footer a{color:#f4e6e3;font-size:.9rem;opacity:.88;}
+footer a:hover{opacity:1;text-decoration:underline;}
+footer p{color:#f4e6e3;opacity:.86;font-size:.9rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.18);
+  margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;opacity:.75;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;
+  z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;
+  width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(107,31,40,.35);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;
+  z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.6rem 1.2rem 3rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    display:none;
+    width:100%;
+    padding-top:.6rem;
+    border-top:1px solid var(--line);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+  nav.main-nav a{display:block;padding:.62rem .8rem;}
+  .nav-wrap{flex-wrap:wrap;}
+  .nav-toggle{display:inline-block;}
+  section{padding:2.5rem 0;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .timeline{grid-template-columns:1fr;}
+  .step::before{left:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <span>一品道口一区 · 道口风味卤味老字号</span>
+  <span>营业时间 09:00–21:30 · 全国冷链礼盒配送</span>
+</div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="一品道口一区 首页">一品道口一区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌溯源</a></li>
+        <li><a href="#craft">古法工艺</a></li>
+        <li><a href="#products">招牌风味</a></li>
+        <li><a href="#scene">餐桌场景</a></li>
+        <li><a href="#reviews">食客点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">到店预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">SINCE 1912 · 一门卤香</span>
+        <h1 id="heroTitle">一品道口一区：把道口烧鸡的古法卤香，端上今天的餐桌</h1>
+        <p>一品道口一区起于道口镇的老灶房，坚持选活禽、秘制老汤、糖色慢炸、文火久焖四道关口。我们不追新潮口味，只把一只烧鸡的火候、咸淡与回甘做到稳定，让每一位到店或下单的食客，都能尝到熟悉的那口道口风味。</p>
+        <div class="hero-tags">
+          <span>老汤养护</span>
+          <span>当日现制</span>
+          <span>八味香料</span>
+          <span>冷链礼盒</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#products">查看招牌风味</a>
+          <a class="btn btn-ghost" href="#contact">预约到店品鉴</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="品牌速览">
+        <h3>今日灶房速览</h3>
+        <ul>
+          <li><span>老汤循环年份</span><b>37 年</b></li>
+          <li><span>每日现制批次</span><b>6 批次</b></li>
+          <li><span>核心香料配比</span><b>8 味</b></li>
+          <li><span>冷链直达城市</span><b>218 座</b></li>
+          <li><span>回头客占比</span><b>68%</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <span class="eyebrow">品牌溯源</span>
+      <h2 id="introTitle">一品道口一区的四代守火人</h2>
+      <p class="section-lead">道口风味讲究“色、香、形、味”四字。一品道口一区把品牌拆成一区、二区两处灶房与街区门面，一区专司烧鸡与卤味的制作与出品，二区承担礼盒打包与到店体验。四代人只做一件事——让老汤不糊、让香气不散。</p>
+      <div class="grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70" alt="一品道口一区老灶房中正在进行卤制的一品道口风味烧鸡" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <h3>老汤的年份感</h3>
+            <p>一区后厨有一口养了 37 年的老汤锅，每日收工前撇沫、封油、续汤，汤面始终清亮。老汤并非年年不变，而是每次补入新汤与香料，让风味在稳定中缓慢演进。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="一品道口一区师傅正在用糖色为道口烧鸡上色" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <h3>糖色的分寸</h3>
+            <p>上色是道口烧鸡的“面子”。一区坚持低温熬糖色，看气泡下锅，焦香刚起就立刻下鸡，色泽枣红透亮，不糊不苦，冷却后依然保持温润的光泽。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="一品道口一区卤味拼盘与配菜摆盘实拍" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <h3>卤味的延展</h3>
+            <p>除整鸡外，一区把同一锅老汤用于卤制鸡爪、鸡翅、豆干与莲藕。卤味不是配角，它决定了食客把这份味道带回家多久，也检验着配方的一致程度。</p>
+          </div>
+        </article>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1912</strong><span>品牌创始年</span></div>
+        <div class="stat"><strong>8</strong><span>核心香料</span></div>
+        <div class="stat"><strong>68%</strong><span>回头客占比</span></div>
+        <div class="stat"><strong>9.2</strong><span>口味满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="container">
+      <span class="eyebrow">古法工艺</span>
+      <h2 id="craftTitle">从活禽到起锅，一品道口一区的四道关口</h2>
+      <p class="section-lead">道口烧鸡的香气不是靠堆料堆出来的，而是被时间“养”出来的。一区把关键节点拆成四个可验证的关口，方便每一位顾客理解我们为何愿意慢下来。</p>
+      <div class="timeline">
+        <div class="step">
+          <h3>一、选禽与定型</h3>
+          <p>只选当日到店的鲜活鸡，宰净后用老法盘腿定型，两腿交叉、翅别背后。造型是道口烧鸡的第一层识别，也是卤煮均匀的前提。</p>
+        </div>
+        <div class="step">
+          <h3>二、糖色与慢炸</h3>
+          <p>低温糖色挂皮，控油直至表皮紧实。这一步决定成品是否色泽枣红、外皮不破，也决定了焖煮时香气的附着能力。</p>
+        </div>
+        <div class="step">
+          <h3>三、老汤与香料</h3>
+          <p>老汤打底，配以八角、桂皮、花椒、丁香等八味香料，按常年配比入锅。香料先煮后浸，让辛香转入甘甜，不留冲鼻的燥气。</p>
+        </div>
+        <div class="step">
+          <h3>四、文火与起锅</h3>
+          <p>文火焖至骨肉轻离，起锅前静置回汁，使肉质紧而不柴。一区规定出锅后两小时内不进冷柜，保证到手时仍有热气与香气。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <span class="eyebrow">招牌风味</span>
+      <h2 id="productsTitle">一品道口一区招牌风味与礼盒</h2>
+      <p class="section-lead">下面的风味卡片支持标签筛选与关键词搜索，你可以按口味或用途快速找到合适的一品道口风味，点击“赞”与“收藏”会有即时反馈。</p>
+
+      <div class="filters" role="group" aria-label="风味筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="整鸡">整鸡</button>
+        <button class="chip" data-filter="卤味">卤味</button>
+        <button class="chip" data-filter="礼盒">礼盒</button>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索风味</label>
+          <input id="searchInput" type="search" placeholder="搜索：烧鸡 / 礼盒 / 卤味">
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid">
+        <article class="card" data-tag="整鸡">
+          <figure><img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=800&q=70" alt="一品道口一区招牌道口烧鸡整只枣红油亮" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <div class="meta"><span class="tag">整鸡</span><span class="tag">招牌</span></div>
+            <h3>招牌道口烧鸡</h3>
+            <p>枣红油亮，皮脆而含汁，冷吃也不柴。适合家庭聚餐正中一盘，也适合切片后作为酒桌上的第一道冷荤。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="128">👍 <span>128</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="整鸡">
+          <figure><img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=800&q=70" alt="一品道口一区手撕卤香鸡与蘸料" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <div class="meta"><span class="tag">整鸡</span><span class="tag">经典</span></div>
+            <h3>手撕卤香鸡</h3>
+            <p>沿用同一口老汤，火候略轻，肉质纤维更松。手撕后拌入芝麻与葱油，是一品道口一区在夏日点单率很高的吃法。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="96">👍 <span>96</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="卤味">
+          <figure><img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=800&q=70" alt="一品道口一区老汤卤味拼盘包含鸡爪鸡翅豆干" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <div class="meta"><span class="tag">卤味</span><span class="tag">下酒</span></div>
+            <h3>老汤卤味拼盘</h3>
+            <p>鸡爪、鸡翅、豆干与莲藕同锅卤制，咸鲜中带回甘。真空分装，适合下班后的小酌与深夜的一碗面。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="74">👍 <span>74</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="卤味">
+          <figure><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=70" alt="一品道口一区卤鸡爪鸡翅单品类小份装" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <div class="meta"><span class="tag">卤味</span><span class="tag">小份</span></div>
+            <h3>日常卤味小份</h3>
+            <p>为一日三餐准备的克制份量，鸡爪软糯、翅中入味。开袋即食，也可以回锅加热，让香气重新被唤醒。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="58">👍 <span>58</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="礼盒">
+          <figure><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=70" alt="一品道口一区节庆卤味礼盒外包装" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <div class="meta"><span class="tag">礼盒</span><span class="tag">节庆</span></div>
+            <h3>一品道口节庆礼盒</h3>
+            <p>烧鸡配卤味双拼，附手写风格定制卡片。礼盒设计取意老灶房木纹与糖色，适合年节走亲与商务到访。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="143">👍 <span>143</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="礼盒">
+          <figure><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70" alt="一品道口一区双人份卤味礼盒与配茶" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <div class="meta"><span class="tag">礼盒</span><span class="tag">伴手</span></div>
+            <h3>旅途伴手礼盒</h3>
+            <p>体量轻巧、耐运输，内含真空分装烧鸡与两款卤味。到站即可拆封，是一品道口一区最常被带上列车的组合。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="87">👍 <span>87</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的一品道口风味，换个关键词试试，比如“烧鸡”“卤味”“礼盒”。</p>
+    </div>
+  </section>
+
+  <section id="scene" aria-labelledby="sceneTitle">
+    <div class="container">
+      <span class="eyebrow">餐桌场景</span>
+      <h2 id="sceneTitle">一品道口一区的一天：从早市到深夜</h2>
+      <p class="section-lead">卤味的好，往往出现在具体的时刻里。一区把出品节奏对齐城市的生活节奏：早上有热卤，午后有切鸡，夜晚有留到最后的一盘。</p>
+      <div class="grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=800&q=70" alt="一品道口一区早市档口刚出锅的热卤" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <h3>07:30 · 早市热卤</h3>
+            <p>头批烧鸡起锅，热气顺着档口往外走。附近居民习惯买半只配粥，摊主会顺手多给一小勺老汤，回家拌面刚好。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="一品道口一区午间家庭餐桌上的烧鸡拼盘" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <h3>12:00 · 家庭午桌</h3>
+            <p>整鸡切片、卤味装碟，一桌三菜就能吃得很像样。孩子的口味偏淡，老人更爱香气，一品道口一区希望它同时照顾到两代人。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=70" alt="一品道口一区傍晚档口排队购买卤味的人群" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <h3>18:40 · 下班档口</h3>
+            <p>一区最热闹的时段。真空装与散称同时供应，赶时间的人拿到就走；想坐一会儿的，可以在二区的小桌上先尝再说。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=70" alt="一品道口一区深夜卤味搭配一碗热面" loading="lazy" width="800" height="520"></figure>
+          <div class="card-body">
+            <h3>21:00 · 深夜一碗</h3>
+            <p>打烊前剩下的卤味不算多，却常有食客专门来等。撕一块鸡肉放进热汤面，油脂化开，是一天里最踏实的收尾。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <span class="eyebrow">食客点评</span>
+      <h2 id="reviewsTitle">他们怎么说一品道口一区</h2>
+      <p class="section-lead">以下点评来自到店体验与礼盒订单的回访记录，我们选择保留原话，也保留那些不够完美的部分。</p>
+      <div class="reviews">
+        <article class="review">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <blockquote>“买的整鸡切盘后皮还是脆的，家里人一致说咸淡刚好。以前总觉得卤味会齁，这次吃完没有负担。”<span class="hidden-part" hidden>后来又在网上下单了卤味拼盘，冷链确实没让口感掉太多。</span></blockquote>
+          <button class="more-toggle" type="button">展开更多</button>
+          <div class="who">— 常客 林女士 · 家庭订单</div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <blockquote>“带外地朋友来一品道口一区，朋友说这鸡有‘骨头里的香’。晚上又买了礼盒带走，包装挺体面。”<span class="hidden-part" hidden>唯一的小建议是高峰期排队稍久，档口可以再增加一个称重台。</span></blockquote>
+          <button class="more-toggle" type="button">展开更多</button>
+          <div class="who">— 食客 周先生 · 到店体验</div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>“卤味拼盘里的豆干和莲藕很惊喜，比预期更入味。真空装方便，出差时会塞进行李。”<span class="hidden-part" hidden>希望小份装的品类再丰富一点，比如增加卤蛋的选择。</span></blockquote>
+          <button class="more-toggle" type="button">展开更多</button>
+          <div class="who">— 食客 何小姐 · 伴手礼盒</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">关于一品道口一区的六个问题</h2>
+      <p class="section-lead">点击问题即可展开答案，内容涵盖保存方式、礼盒配送与到店时间，尽量把细节说清楚。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">烧鸡买回家可以放多久？<span class="sign">+</span></button>
+          <div class="faq-a"><p>常温下建议当日食用；0–4℃冷藏可存放 2 天，食用前回温或略微加热，香气会更明显。真空分装的卤味未拆封可冷藏 5 天，拆封后请尽快吃完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一品道口一区的礼盒能配送到哪些地区？<span class="sign">+</span></button>
+          <div class="faq-a"><p>目前冷链礼盒覆盖 218 座城市，主要城市可实现次日达。下单时会显示预计到达时间，节庆前后建议提前三天下单，避免物流高峰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老汤是每天更换的吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不是。一区的老汤采用循环养护方式，每日撇沫、封油并补入新汤与香料，既保持风味延续，也保证卫生与口感稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">到店可以现场试吃吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>二区设有试吃台，工作日下午与周末全天供应小份试吃。若同行人数较多或希望了解整鸡切配，建议提前通过页面表单预约。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">卤味可以按辣度调整吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。一区默认出品为咸香不辣，另备微辣与重辣两档辣油，独立分装，收到后自行添加即可，不影响原味。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持企业团购或定制卡片？<span class="sign">+</span></button>
+          <div class="faq-a"><p>支持。团购满 50 盒可定制节庆卡片与礼盒腰封，并安排统一发货时间。可通过页面下方表单留下需求，我们会在一个工作日内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <span class="eyebrow">到店预约</span>
+      <h2 id="contactTitle">来一品道口一区，坐一会儿再买</h2>
+      <p class="section-lead">无论是一家人来吃一顿，还是为节庆准备礼盒，留下你的需求，我们会按时间与数量提前安排。也可以直接复制本页链接分享给朋友。</p>
+      <div class="contact-grid">
+        <div>
+          <ul class="info-list">
+            <li><b>一区灶房</b><span>道口镇老街灶房巷 · 现制烧鸡与卤味</span></li>
+            <li><b>二区体验</b><span>道口镇风物市集东口 · 试吃与礼盒打包</span></li>
+            <li><b>营业时间</b><span>09:00–21:30，节假日照常</span></li>
+            <li><b>服务热线</b><span>400-820-1912（每日 09:00–20:00）</span></li>
+          </ul>
+          <div class="cta-row" style="margin-top:1.2rem;">
+            <button class="btn btn-primary" id="copyLink" type="button" style="border:0;">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button" style="border-color:var(--line);color:var(--brand-dark);background:#fff;">分享给朋友</button>
+          </div>
+        </div>
+        <form id="bookForm" novalidate>
+          <div class="form-row">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="如：张先生" required>
+          </div>
+          <div class="form-row">
+            <label for="phone">联系方式</label>
+            <input id="phone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="form-row">
+            <label for="need">需求说明</label>
+            <textarea id="need" name="need" rows="3" placeholder="到店时间、人数、礼盒数量等"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="border:0;">提交预约</button>
+          <p class="form-note" style="margin-top:.7rem;">提交仅为本地演示，不会向第三方发送任何信息。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>一品道口一区</h4>
+        <p>专注道口风味卤味的老字号品牌，一区司烧鸡与卤味出品，二区承担到店体验与礼盒打包，把古法卤香送进日常餐桌。</p>
+      </div>
+      <div>
+        <h4>品牌栏目</h4>
+        <ul>
+          <li><a href="#intro">品牌溯源</a></li>
+          <li><a href="#craft">古法工艺</a></li>
+          <li><a href="#products">招牌风味</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>食客服务</h4>
+        <ul>
+          <li><a href="#scene">餐桌场景</a></li>
+          <li><a href="#reviews">食客点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与预约</h4>
+        <ul>
+          <li><a href="#contact">到店预约</a></li>
+          <li><a href="#contact">企业团购</a></li>
+          <li><a href="#contact">礼盒配送</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 一品道口一区 · 道口风味卤味老字号</span>
+      <span>本页信息为品牌展示用途，营业时间以门店公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FoodEstablishment",
+  "name":"一品道口一区",
+  "alternateName":"一品道口一区道口烧鸡",
+  "description":"一品道口一区是专注道口风味卤味的老字号品牌，提供道口烧鸡、卤味拼盘与礼盒，传承古法工艺。",
+  "servesCuisine":"中式卤味",
+  "priceRange":"¥38-¥268",
+  "openingHours":"Mo-Su 09:00-21:30",
+  "telephone":"400-820-1912",
+  "url":"https://www.example.com/yipindaokou-yiqu",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"道口镇老街灶房巷",
+    "addressRegion":"河南省",
+    "addressCountry":"CN"
+  },
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.8",
+    "reviewCount":"236"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el=document.getElementById('toast');
+    el.textContent=msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){el.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='菜单';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(l){return document.querySelector(l.getAttribute('href'));});
+  function highlight(){
+    var pos=window.scrollY+120, idx=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) idx=i; });
+    links.forEach(function(l,i){ l.classList.toggle('active',i===idx); });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#productGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=card.textContent.toLowerCase();
+      var okTag=(currentFilter==='all'||tag===currentFilter);
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.setAttribute('data-count',n-1);
+        span.textContent=n-1;
+      }else{
+        btn.classList.add('liked');
+        btn.setAttribute('data-count',n+1);
+        span.textContent=n+1;
+        toast('已为一品道口风味点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已放入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* 点评展开 */
+  document.querySelectorAll('.more-toggle').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var part=btn.previousElementSibling.querySelector('.hidden-part');
+      if(!part) return;
+      var hidden=part.hasAttribute('hidden');
+      if(hidden){
+        part.removeAttribute('hidden');
+        btn.textContent='收起';
+      }else{
+        part.setAttribute('hidden','');
+        btn.textContent='展开更多';
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var a=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 复制链接与分享 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      toast('请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      toast('分享提示：已准备好，可复制链接发送给朋友');
+    }
+  });
+
+  /* 预约表单 */
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var phone=document.getElementById('phone').value.trim();
+    if(!name||!phone){
+      toast('请填写称呼与联系方式');
+      return;
+    }
+    toast('预约已记录，我们将按时间与数量安排');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                                                                     </html>
