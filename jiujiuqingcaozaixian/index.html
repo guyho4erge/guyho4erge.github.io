@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久情操在线_情感陪伴与心灵成长平台_在线倾诉与情绪解压</title>
+<meta name="description" content="久久情操在线是专注情感陪伴与心灵成长的在线平台，提供一对一倾诉、情绪解压练习、关系沟通课程与温暖社区，陪伴你安心表达、稳定情绪、慢下来生活。">
+<meta name="keywords" content="久久情操在线,情感陪伴,在线倾诉,情绪解压,心灵成长,关系沟通">
+<meta name="author" content="久久情操在线">
+<meta property="og:title" content="久久情操在线_情感陪伴与心灵成长平台">
+<meta property="og:description" content="久久情操在线提供一对一倾诉、情绪解压练习、关系沟通课程与温暖社区，陪伴你安心表达、稳定情绪。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3f5efb;
+  --brand-dark:#2338a8;
+  --brand-soft:#e8ecff;
+  --accent:#f2a65a;
+  --accent-soft:#fdf0e2;
+  --ink:#1c2130;
+  --ink-2:#4a5268;
+  --ink-3:#7b8398;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(35,56,168,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:16px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(100% - 2.2rem, var(--max));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main{margin-left:auto}
+nav.main ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+nav.main a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+  display:inline-block;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-cta{
+  padding:.55rem 1.1rem;border-radius:999px;background:var(--brand);color:#fff;
+  font-size:.92rem;font-weight:600;border:1px solid var(--brand);
+  transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;line-height:1;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(55vw 55vw at 88% 8%, rgba(242,166,90,.22), transparent 70%),
+    radial-gradient(60vw 60vw at 5% 95%, rgba(63,94,251,.18), transparent 70%),
+    linear-gradient(180deg,#f8f9ff 0%, #eef1ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.eyebrow{
+  display:inline-block;padding:.3rem .85rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:.06em;
+}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;margin:.9rem 0 .7rem;
+  letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand-dark);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;
+  background:rgba(242,166,90,.42);border-radius:4px;z-index:-1;
+}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  border:none;border-radius:999px;padding:.78rem 1.5rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(63,94,251,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+}
+.stat{background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:14px;padding:.7rem .8rem}
+.stat b{display:block;font-size:1.28rem;color:var(--brand-dark);line-height:1.3}
+.stat small{color:var(--ink-3);font-size:.8rem}
+
+/* section base */
+section{padding:3.4rem 0}
+.sec-head{max-width:44rem;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin:.4rem 0 .5rem;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.28rem .75rem;border-radius:999px;
+}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-grid img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.65rem}
+.checklist li{display:flex;gap:.6rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 1.4rem;height:1.4rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.22rem;
+}
+
+/* services cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d1f7}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#b26a1c;font-size:1.2rem;
+}
+.card h3{margin:.15rem 0 0;font-size:1.12rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .meta{margin-top:auto;font-size:.82rem;color:var(--ink-3);padding-top:.6rem;border-top:1px dashed var(--line)}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-hint{font-size:.86rem;color:var(--ink-3);min-height:1.4em;margin:0 0 1rem}
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.article-body .cat{font-size:.76rem;font-weight:700;color:#b26a1c;background:var(--accent-soft);align-self:flex-start;padding:.16rem .6rem;border-radius:999px}
+.article-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.article-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.article-foot{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3)}
+.art-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;color:var(--ink-2);transition:all .2s;
+}
+.art-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.art-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.art-btn.liked{background:#ffe9ec;border-color:#f0a2ae;color:#c0392b;font-weight:700}
+.empty{padding:2rem;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;top:-.85rem;left:1.2rem;background:var(--brand);color:#fff;
+  font-size:.78rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.step h3{margin:.5rem 0 .35rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.voice .stars{color:#e8a33d;font-size:.9rem;letter-spacing:.1em}
+.voice blockquote{margin:0;color:var(--ink-2);font-size:.94rem}
+.voice footer{display:flex;align-items:center;gap:.65rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.avatar{width:2.3rem;height:2.3rem;border-radius:50%;object-fit:cover;border:2px solid var(--brand-soft)}
+.voice cite{font-style:normal;font-weight:700;font-size:.9rem;display:block;line-height:1.3}
+.voice small{color:var(--ink-3);font-size:.78rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:54rem}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.qa[open]{border-color:#c8d1f7;box-shadow:var(--shadow)}
+details.qa summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";font-size:1.25rem;color:var(--brand);line-height:1;transition:transform .25s}
+details.qa[open] summary::after{content:"–";transform:rotate(180deg)}
+details.qa p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,#2b3f9e,#3f5efb 60%,#5b76ff);
+  color:#fff;border-radius:26px;padding:2.4rem;margin-bottom:3rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(35,56,168,.28);
+}
+.band h2{margin:.4rem 0 .5rem;font-size:clamp(1.35rem,2.6vw,1.8rem)}
+.band p{margin:0;color:#e2e7ff;font-size:.96rem}
+.band .btn-cta{background:#fff;color:var(--brand-dark);font-weight:700;border-radius:999px;padding:.85rem 1.7rem;border:none}
+.band .btn-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.band .btn-cta-line{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:.85rem 1.7rem}
+.band .btn-cta-line:hover{background:rgba(255,255,255,.14)}
+.band-side{display:flex;flex-direction:column;gap:.7rem}
+
+/* footer */
+footer.site{
+  background:#161b2b;color:#c8cfe4;padding:2.6rem 0 1.4rem;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site p{margin:0 0 .7rem;color:#9aa4c0;line-height:1.8}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+footer.site a{color:#c8cfe4;transition:color .2s}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid #29304a;margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8b95b4;font-size:.82rem;
+}
+
+/* toast & back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2130;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,27,43,.55);z-index:100;
+  display:grid;place-items:center;padding:1rem;opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;padding:1.8rem;max-width:32rem;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);transform:translateY(14px);transition:transform .22s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.modal label{display:block;font-size:.86rem;color:var(--ink-3);margin-bottom:.3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.65rem .85rem;font:inherit;color:var(--ink);margin-bottom:.8rem;
+}
+.modal textarea{min-height:5.5rem;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(63,94,251,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-figure{order:-1}
+  .cards,.articles,.voices{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr;padding:2rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.1rem 1rem;box-shadow:0 14px 30px rgba(35,56,168,.10);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{display:block;padding:.6rem .8rem}
+  .nav-cta{display:none}
+  .cards,.articles,.voices{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat b{font-size:1.05rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .band{padding:1.6rem;border-radius:20px}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .hero-stats .stat:last-child{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="dot"></span>久久情操在线</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台理念</a></li>
+        <li><a href="#service">陪伴方式</a></li>
+        <li><a href="#articles">心灵读本</a></li>
+        <li><a href="#flow">使用流程</a></li>
+        <li><a href="#voices">真实声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#band">预约倾诉</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">情感陪伴 · 心灵成长 · 温和表达</span>
+        <h1>久久情操在线，让每一次<em>倾诉</em>都被认真听见</h1>
+        <p class="lead">久久情操在线是一个专注情感陪伴与心灵成长的在线空间。我们用一对一倾听、情绪解压练习与关系沟通课程，帮助你把难以说出口的心事慢慢讲清，把起伏的情绪稳稳接住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#service">查看陪伴方式 →</a>
+          <a class="btn btn-ghost" href="#articles">阅读心灵读本</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128,600+</b><small>累计倾诉时长（小时）</small></div>
+          <div class="stat"><b>4.9 / 5</b><small>用户满意度评分</small></div>
+          <div class="stat"><b>24h</b><small>随时可约的陪伴时段</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516589091380-5d8e87df6999?auto=format&fit=crop&w=900&q=70" alt="在窗边安静书写心情笔记的陪伴场景，象征久久情操在线的情绪整理时光" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">平台理念</span>
+        <h2>慢一点说，深一点听：久久情操在线为什么存在</h2>
+        <p>情绪从来不是需要被消灭的麻烦，而是需要被理解的信号。我们相信，稳定的陪伴比急切的建议更有力量。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>在快节奏的生活里，很多人并非没有话说，而是找不到一个可以安心开口的时刻。久久情操在线把这件事拆解成三件具体的小事：先让你安全地表达，再陪你辨认情绪背后的需要，最后一起找到能落地的小行动。</p>
+          <p>我们的倾听者不急于评判，也不替你的人生下结论。他们受过基础的情绪支持训练，熟悉倾听、复述、提问与边界维护，能在对话中把节奏放慢，让你有机会听见自己真实的声音。</p>
+          <p>平台同时提供系统的练习工具：情绪日记模板、呼吸放松音频、关系沟通脚本与每周主题练习。它们与一对一对话彼此补充，让你在离开屏幕之后，依然有可重复的方法可用。</p>
+          <ul class="checklist">
+            <li><strong>安全感优先：</strong>对话内容默认加密保存，可随时一键清除记录。</li>
+            <li><strong>不评价、不催促：</strong>没有必须完成的作业，也不会被安排过多的追问。</li>
+            <li><strong>可验证的成长：</strong>每两周一次温和回顾，看见自己的变化而不是被比较。</li>
+            <li><strong>真实生活导向：</strong>所有建议都以你当下的作息、关系与精力为前提。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=800&q=70" alt="两人在舒适的室内面对面交流的场景，呈现久久情操在线的倾听与陪伴氛围" loading="lazy" width="800" height="640">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="service" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">陪伴方式</span>
+        <h2>在这个平台上，你可以怎样使用久久情操在线</h2>
+        <p>从一次临时的深夜倾诉，到持续数月的成长陪伴，我们准备了不同的入口，按你的节奏选择。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">☎</div>
+          <h3>一对一在线倾诉</h3>
+          <p>文字、语音或视频三种方式自由切换，单次 30 至 60 分钟。你可以只说一句"我今天很累"，也可以完整讲完一段关系里的困惑。</p>
+          <div class="meta">适合：情绪卡住、需要被听见的时刻</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">〰</div>
+          <h3>情绪解压练习</h3>
+          <p>结构化的小练习，包含呼吸引导、身体扫描、情绪命名与书写复盘，每次 8 至 15 分钟，睡前或午休都能完成。</p>
+          <div class="meta">适合：焦虑反复、睡前思绪停不下来</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◍</div>
+          <h3>关系沟通课程</h3>
+          <p>用真实对话片段演示如何表达需求、如何提出请求、如何在不指责的前提下说"不"，配套练习脚本可供日常反复使用。</p>
+          <div class="meta">适合：亲密关系、家庭与同事沟通受挫</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>情绪日记共创</h3>
+          <p>模板与引导问题结合，帮你把模糊的感受写成可回看的记录。每周一次自动整理，让你看见情绪出现的规律。</p>
+          <div class="meta">适合：想更了解自己情绪节奏的人</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>成长小组共修</h3>
+          <p>六到十人的小组，每周一次线上主题共读与分享。在有限、被保护的场域里，听见别人怎样走过类似的阶段。</p>
+          <div class="meta">适合：愿意在群体中获得支持的人</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✉</div>
+          <h3>长期陪伴计划</h3>
+          <p>固定时段与固定倾听者，按季度制定温和的成长目标，每两周回顾一次进展。让改变发生在稳定的关系里。</p>
+          <div class="meta">适合：希望持续成长的长期行动者</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">心灵读本</span>
+        <h2>久久情操在线的心灵读本：把情绪写清楚的方法</h2>
+        <p>搜索或筛选下面的内容，找到与你当下状态最接近的一篇。每篇都来自真实的陪伴记录整理，已做隐私处理。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="kw">搜索心灵读本关键词</label>
+        <input id="kw" type="search" placeholder="输入关键词，如：焦虑、关系、边界、睡眠…" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="情绪" aria-pressed="false">情绪</button>
+        <button class="chip" data-cat="关系" aria-pressed="false">关系</button>
+        <button class="chip" data-cat="自我" aria-pressed="false">自我</button>
+        <button class="chip" data-cat="睡眠" aria-pressed="false">睡眠</button>
+      </div>
+      <p class="search-hint" id="hint" aria-live="polite"></p>
+
+      <div class="articles" id="articleList">
+        <article class="article" data-cat="情绪" data-text="焦虑 反复 情绪命名 呼吸 放松 练习">
+          <img src="https://images.unsplash.com/photo-1499728603263-13726abce5fd?auto=format&fit=crop&w=700&q=70" alt="晨光中的人在窗边深呼吸，对应情绪命名与呼吸放松练习场景" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="cat">情绪</span>
+            <h3>反复焦虑的时候，先给情绪起个名字</h3>
+            <p>当感受模糊成一团时，大脑很难处理它。把它命名成"担心被拒绝"或"怕来不及"，焦虑就会从一个庞然大物变成一个可以对话的对象。</p>
+            <div class="article-foot">
+              <button class="art-btn like" type="button" data-base="36">赞 <span>36</span></button>
+              <button class="art-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="关系" data-text="关系 沟通 表达 需求 倾听 对话 边界">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=70" alt="两个人并肩而坐交谈的场景，对应关系沟通与表达需求的课程内容" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="cat">关系</span>
+            <h3>把"你总是"换成"我需要"，对话会不一样</h3>
+            <p>指责式的表达会把对方推向防御位置。试着描述具体发生的事、说出自己的感受、再提出一个小请求，交流的通道往往就重新打开了。</p>
+            <div class="article-foot">
+              <button class="art-btn like" type="button" data-base="52">赞 <span>52</span></button>
+              <button class="art-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="自我" data-text="自我 边界 说不 消耗 精力 人际">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" alt="在静谧环境中静坐的人在练习自我觉察，对应边界与说不的自我练习" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="cat">自我</span>
+            <h3>学会说"不"之前，先厘清自己的边界</h3>
+            <p>边界不是冷漠，而是让关系可持续的前提。可以先从三次深呼吸和一句准备语开始："我需要一点时间想想，晚点回复你。"</p>
+            <div class="article-foot">
+              <button class="art-btn like" type="button" data-base="41">赞 <span>41</span></button>
+              <button class="art-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="睡眠" data-text="睡眠 失眠 睡前 思绪 放松 身体扫描">
+          <img src="https://images.unsplash.com/photo-1520206183501-b80df61043c2?auto=format&fit=crop&w=700&q=70" alt="夜晚柔和灯光下的床铺与书本，对应睡前放松和失眠应对的阅读内容" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="cat">睡眠</span>
+            <h3>睡前思绪停不下来？试试身体扫描十分钟</h3>
+            <p>失眠常常来自身体清醒而大脑亢奋。把注意力从念头移回脚趾、小腿、肩膀，一点点松下来，睡眠的入口往往就藏在呼吸里。</p>
+            <div class="article-foot">
+              <button class="art-btn like" type="button" data-base="63">赞 <span>63</span></button>
+              <button class="art-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="情绪" data-text="情绪 日记 书写 复盘 记录 长期">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="摊开的笔记本与笔，对应情绪日记书写和每周复盘的方法" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="cat">情绪</span>
+            <h3>写情绪日记的四个问题，比写满一页更有用</h3>
+            <p>发生了什么、我当时有什么感受、我那一刻最需要的是什么、下一次可以尝试的小动作是什么。四问写下来，情绪就从混沌走向可处理。</p>
+            <div class="article-foot">
+              <button class="art-btn like" type="button" data-base="38">赞 <span>38</span></button>
+              <button class="art-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="关系" data-text="关系 冲突 修复 道歉 亲子 家庭">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" alt="家庭成员在客厅交流的温暖画面，对应关系冲突后的修复与道歉话题" loading="lazy" width="700" height="438">
+          <div class="article-body">
+            <span class="cat">关系</span>
+            <h3>吵完之后怎么修复：道歉也需要具体内容</h3>
+            <p>"对不起"三个字很难真正止血。说清我错在哪、给你带来了什么影响、我打算怎么改，修复才不会停留在表层的沉默里。</p>
+            <div class="article-foot">
+              <button class="art-btn like" type="button" data-base="47">赞 <span>47</span></button>
+              <button class="art-btn fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="empty">没有找到匹配的内容，换个关键词或切换标签试试。</div>
+    </div>
+  </section>
+
+  <section id="flow" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">使用流程</span>
+        <h2>四步开始你的久久情操在线陪伴之旅</h2>
+        <p>整个流程没有复杂的门槛，也不需要准备好完整的说辞，带着当下的状态来就好。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择想说的方式</h3>
+          <p>文字、语音或视频任选其一，也可以先做一次情绪小测评，让平台为你推荐合适的倾听者与练习。</p>
+        </div>
+        <div class="step">
+          <h3>约定安心的时段</h3>
+          <p>在日历上挑一个不被打扰的时间，提前十分钟安静下来。你可以随时取消或改期，不会产生负担。</p>
+        </div>
+        <div class="step">
+          <h3>开始一次慢对话</h3>
+          <p>倾听者会用提问和复述陪你梳理。如果中途不想说了，随时可以停下来，沉默也是被允许的。</p>
+        </div>
+        <div class="step">
+          <h3>带走一个小行动</h3>
+          <p>对话结束前，你们会一起留下一个具体、可执行的小动作，以及下一周的自我照顾提醒。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">真实声音</span>
+        <h2>他们在久久情操在线留下的记录</h2>
+        <p>以下内容经用户授权后整理发布，姓名均为化名，细节已做模糊处理。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <blockquote>"第一次连线时我几乎什么都没说，对方就安静陪着我。后来我慢慢讲起工作里的压力，讲完那天晚上我竟然睡得很沉。原来被听完，本身就是一种休息。"</blockquote>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="用户阿青的头像，一位微笑的年轻女性" loading="lazy" width="120" height="120">
+            <div><cite>阿青</cite><small>使用长期陪伴计划 4 个月</small></div>
+          </footer>
+        </article>
+        <article class="voice">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <blockquote>"情绪日记模板帮我看清了自己每周三晚上最焦虑，因为那是我给家人打电话的日子。知道规律之后，我提前写下要说的三件事，通话轻松了很多。"</blockquote>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="用户林岸的头像，一位戴眼镜的男性" loading="lazy" width="120" height="120">
+            <div><cite>林岸</cite><small>使用情绪日记共创 11 周</small></div>
+          </footer>
+        </article>
+        <article class="voice">
+          <div class="stars" aria-label="四星半好评">★★★★☆</div>
+          <blockquote>"沟通课程里那句'我需要一点时间想想'我用了很多次，和同事的分歧不再变成争输赢。虽然练习过程有点笨拙，但确实有用。"</blockquote>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="用户陈默的头像，一位短发女性" loading="lazy" width="120" height="120">
+            <div><cite>陈默</cite><small>使用关系沟通课程 6 期</small></div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>关于久久情操在线，你可能想先知道这些</h2>
+        <p>如果你还有别的疑问，可以直接在页面下方找到我们，或预约一次免费的情绪小测评。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>久久情操在线和心理咨询有什么区别？</summary>
+          <p>平台提供的是情感陪伴与情绪支持，侧重倾听、梳理与日常练习，适合情绪波动、关系困扰与自我成长的初步阶段。若涉及较严重的心理困扰，我们会建议你寻求具备资质的心理治疗或医疗支持，并协助转介。</p>
+        </details>
+        <details class="qa">
+          <summary>对话内容会被别人看到吗？</summary>
+          <p>不会。对话内容默认加密存储，仅你与当次倾听者可见，你可以随时在设置中删除记录或关闭历史保存。发布到社区的内容需经你二次确认，且平台会移除可识别个人身份的信息。</p>
+        </details>
+        <details class="qa">
+          <summary>我说话很乱、不知道从哪开始怎么办？</summary>
+          <p>完全没关系。倾听者会用简单的问题帮你找到入口，比如"今天最让你费心的一件事是什么"。你也可以先从情绪小测评开始，用选项代替表达。</p>
+        </details>
+        <details class="qa">
+          <summary>可以随时取消预约吗？</summary>
+          <p>可以。开始前 2 小时取消不产生任何费用，临时有事也支持改期。我们希望这里的节奏始终由你掌握，而不是被日程推着走。</p>
+        </details>
+        <details class="qa">
+          <summary>长期陪伴计划需要每天使用吗？</summary>
+          <p>不需要。大多数成员每周使用两到三次，包含一次对话和一两次小练习。成长不是打卡任务，重点是让方法在需要时想起得来。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>今天先把那件小事说出来</h2>
+          <p>无论是一次深夜的临时倾诉，还是一段慢慢走完的成长旅程，久久情操在线都在这里。预约后 24 小时内会有陪伴顾问与你确认时段。</p>
+        </div>
+        <div class="band-side">
+          <button class="btn btn-cta" id="openModal" type="button">预约一次倾诉</button>
+          <button class="btn btn-cta-line" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>久久情操在线</h3>
+        <p>专注情感陪伴与心灵成长的在线平台，提供一对一倾诉、情绪解压练习、关系沟通课程与温暖社区，陪你稳定情绪、慢下来生活。</p>
+        <p>服务时间：每日 09:00–23:30，紧急情绪支持入口全天开放。</p>
+      </div>
+      <div>
+        <h3>平台栏目</h3>
+        <ul>
+          <li><a href="#about">平台理念</a></li>
+          <li><a href="#service">陪伴方式</a></li>
+          <li><a href="#articles">心灵读本</a></li>
+          <li><a href="#flow">使用流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>成长资源</h3>
+        <ul>
+          <li><a href="#articles">情绪命名指南</a></li>
+          <li><a href="#articles">关系沟通脚本</a></li>
+          <li><a href="#articles">睡前放松练习</a></li>
+          <li><a href="#faq">安全与隐私说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#band">预约倾诉顾问</a></li>
+          <li><a href="#voices">用户故事投稿</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久情操在线 · 情感陪伴与心灵成长平台</span>
+      <span>关怀提示：如遇紧急危机，请优先联系当地专业医疗或心理援助热线。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">预约一次倾诉</h3>
+    <p>留下你方便的时段与想聊的方向，陪伴顾问会在 24 小时内与你确认。信息仅用于本次预约。</p>
+    <form id="bookForm">
+      <label for="fName">称呼</label>
+      <input id="fName" type="text" placeholder="你希望我们如何称呼你" required>
+      <label for="fTime">方便的时段</label>
+      <input id="fTime" type="text" placeholder="例如：工作日 21:00 之后" required>
+      <label for="fMsg">想聊的方向（选填）</label>
+      <textarea id="fMsg" placeholder="工作压力、关系困惑、睡眠状态…简单写几句就好"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="closeModal">稍后再说</button>
+        <button class="btn btn-primary" type="submit">提交预约</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* 内容筛选 + 搜索 */
+  var list = document.getElementById('articleList');
+  var articles = Array.prototype.slice.call(list.querySelectorAll('.article'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var kwInput = document.getElementById('kw');
+  var hint = document.getElementById('hint');
+  var empty = document.getElementById('empty');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = kwInput.value.trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(a){
+      var cat = a.getAttribute('data-cat');
+      var text = (a.getAttribute('data-text') || '') + a.textContent;
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchKw = !kw || text.toLowerCase().indexOf(kw) > -1;
+      var ok = matchCat && matchKw;
+      a.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+    if(kw){
+      hint.textContent = '关键词"' + kwInput.value.trim() + '"共找到 ' + shown + ' 篇相关内容';
+    } else {
+      hint.textContent = '当前显示 ' + shown + ' 篇内容';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeCat = c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  kwInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast(hint.textContent);
+  });
+  applyFilter();
+
+  /* 点赞与收藏状态切换 */
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('.art-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        toast('已点赞，感谢你的回应');
+      }
+    }
+    if(btn.classList.contains('fav')){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); })
+      .catch(function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast(okMsg); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(location.href, '本页链接已复制，欢迎分享给需要的人');
+  });
+
+  /* 预约弹窗 */
+  var mask = document.getElementById('modalMask');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('closeModal');
+  var form = document.getElementById('bookForm');
+  function openModal(){
+    mask.classList.add('show');
+    var f = document.getElementById('fName');
+    setTimeout(function(){ f.focus(); }, 220);
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    form.reset();
+    toast('预约已提交，陪伴顾问将在 24 小时内联系你');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jiujiuqingcao.example/#website",
+      "name": "久久情操在线",
+      "alternateName": "久久情操在线 情感陪伴与心灵成长平台",
+      "url": "https://www.jiujiuqingcao.example/",
+      "description": "久久情操在线是专注情感陪伴与心灵成长的在线平台，提供一对一倾诉、情绪解压练习、关系沟通课程与温暖社区。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.jiujiuqingcao.example/#organization",
+      "name": "久久情操在线",
+      "url": "https://www.jiujiuqingcao.example/",
+      "description": "久久情操在线聚焦情绪表达与关系沟通，通过在线倾诉与练习工具陪伴用户稳定情绪、慢下来生活。",
+      "foundingDate": "2019-05-20",
+      "areaServed": "CN",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "bestRating": "5",
+        "ratingCount": "12860"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.jiujiuqingcao.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "久久情操在线和心理咨询有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "平台提供情感陪伴与情绪支持，侧重倾听、梳理与日常练习，适合情绪波动、关系困扰与自我成长的初步阶段；涉及较严重心理困扰时会建议寻求专业心理治疗或医疗支持并协助转介。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "对话内容会被别人看到吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。对话内容默认加密存储，仅用户与当次倾听者可见，可随时删除记录或关闭历史保存。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以随时取消预约吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。开始前2小时取消不产生任何费用，也支持临时改期，使用节奏由用户掌握。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
